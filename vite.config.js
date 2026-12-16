@@ -16,7 +16,8 @@ export default defineConfig({
                 deportesOnce: resolve(__dirname, 'src/front/deportesOnce.html'),
                 chaqueño: resolve(__dirname, 'src/front/chaqueño.html'),
                 faguar: resolve(__dirname, 'src/front/faguar.html'),
-                eyelit: resolve(__dirname, 'src/front/eyelit.html')
+                eyelit: resolve(__dirname, 'src/front/eyelit.html'),
+                topper: resolve(__dirname, 'src/front/topper.html')
             }
         }
     }
